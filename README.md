@@ -15,8 +15,10 @@ Address data from forms and imports mixes 'Street', 'St.' and 'st', lowercase st
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-address-normalizer
+pip install "git+https://github.com/Trysac/u265-address-normalizer"
 ```
 
 ## Usage
